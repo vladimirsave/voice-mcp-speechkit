@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "voice-mcp-speechkit"
+version = "1.0.0"
+description = "Voice MCP server: Claude and other MCP clients listen and answer out loud. One file, standard library only."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Vladimir Savelyev" }]
+keywords = ["mcp", "model-context-protocol", "claude", "voice", "speech-to-text", "text-to-speech", "speechkit"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/vladimirsave/voice-mcp-speechkit"
+Source = "https://github.com/vladimirsave/voice-mcp-speechkit"
+Issues = "https://github.com/vladimirsave/voice-mcp-speechkit/issues"
+Roadmap = "https://github.com/vladimirsave/voice-mcp-speechkit/blob/main/ROADMAP.md"
+
+[project.scripts]
+voice-mcp-speechkit = "voice_mcp:main"
+
+[tool.setuptools]
+py-modules = ["voice_mcp"]

@@ -4,3 +4,6 @@ yandex-speechkit.env
 *.ogg
 __pycache__/
 *.bak.*
+dist/
+build/
+*.egg-info/

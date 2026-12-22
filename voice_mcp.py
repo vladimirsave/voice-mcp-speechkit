@@ -598,7 +598,8 @@ def selftest() -> int:
     return 0 if ok else 1
 
 
-if __name__ == "__main__":
+def main() -> int:
+    """Точка входа: и для `python voice_mcp.py`, и для команды voice-mcp-speechkit из пакета."""
     # ВХОДЯЩИЙ поток тоже обязан быть UTF-8. На Windows по умолчанию он
     # читается кириллической кодировкой системы, и русский текст запроса
     # приходит искажённым — SpeechKit честно озвучивает мусор, получаются
@@ -606,4 +607,8 @@ if __name__ == "__main__":
     # там кодировку задавала переменная окружения Проверка не должна иметь побочных действий.
     sys.stdin.reconfigure(encoding="utf-8")
     sys.stdout.reconfigure(encoding="utf-8")
-    sys.exit(selftest() if "--selftest" in sys.argv else serve())
+    return selftest() if "--selftest" in sys.argv else serve()
+
+
+if __name__ == "__main__":
+    sys.exit(main())
