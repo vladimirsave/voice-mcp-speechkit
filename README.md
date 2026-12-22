@@ -1,6 +1,10 @@
 # voice-mcp-speechkit
 
-**English** · [Русский](README.ru.md)
+**English** · [Русский](README.ru.md) · [Roadmap](ROADMAP.md)
+
+[![selftest](https://github.com/vladimirsave/voice-mcp-speechkit/actions/workflows/selftest.yml/badge.svg)](https://github.com/vladimirsave/voice-mcp-speechkit/actions/workflows/selftest.yml)
+
+<!-- mcp-name: io.github.vladimirsave/voice-mcp-speechkit -->
 
 A voice MCP server: your agent hears you and answers out loud in Russian.
 
@@ -326,6 +330,15 @@ still empty, suspect the audio format rather than the microphone.
 
 **The voice ignores your changes to the file.**
 MCP servers are started by the client. Restart the client.
+
+---
+
+## Roadmap and contributing
+
+Provider interfaces (Google Cloud Speech, local Whisper and Piper), streaming
+with barge-in, one-command install and more are planned — see
+[ROADMAP.md](ROADMAP.md). These are plans, not current features. To add a
+language or a provider, see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 

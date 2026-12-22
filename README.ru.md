@@ -1,6 +1,8 @@
 # voice-mcp-speechkit
 
-[English](README.md) · **Русский**
+[English](README.md) · **Русский** · [Roadmap](ROADMAP.md)
+
+[![selftest](https://github.com/vladimirsave/voice-mcp-speechkit/actions/workflows/selftest.yml/badge.svg)](https://github.com/vladimirsave/voice-mcp-speechkit/actions/workflows/selftest.yml)
 
 Голосовой MCP-сервер: ваш агент слышит вас и отвечает вслух по-русски.
 
@@ -259,6 +261,15 @@ ffmpeg -list_devices true -f dshow -i dummy
 **Запись пустая, хотя микрофон работает.**
 Убедитесь, что гарнитура выбрана устройством ввода по умолчанию в настройках
 звука системы, и что уровень не в нуле.
+
+---
+
+## Планы и участие
+
+Общие интерфейсы поставщиков речи (Google Cloud Speech, локальные Whisper и
+Piper), потоковый режим с перебиванием, установка одной командой и другое — в
+[ROADMAP.md](ROADMAP.md). Это планы, а не готовые функции. Как добавить язык
+или поставщика — в [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
