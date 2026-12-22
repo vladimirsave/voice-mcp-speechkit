@@ -23,8 +23,8 @@ python voice_mcp.py --selftest
 
 It checks the MCP protocol, behaviour without credentials, wake-word and
 farewell parsing, and silence detection. The last line must read
-`Итог: всё зелёное` ("all green"). CI runs the same command on Ubuntu, Windows
-and macOS for every push and pull request.
+`Итог: всё зелёное` ("all green"). CI runs the same command on Ubuntu and Windows
+for every push and pull request.
 
 ## Add a language
 

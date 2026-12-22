@@ -20,7 +20,8 @@ them, not to compete with them.
 - Five MCP tools: `voice_check`, `wake`, `listen`, `speak`, `converse`.
 - Speech recognition and synthesis through Yandex SpeechKit.
 - An offline self-test (`python voice_mcp.py --selftest`) — no network,
-  microphone or key — run in CI on Ubuntu, Windows and macOS.
+  microphone or key — run in CI on Ubuntu and Windows (it also passed once on
+  macOS; macOS CI is paused while GitHub's macOS runners keep timing out in the queue).
 - Microphone recording currently uses DirectShow, so live recording works on
   Windows only; the server itself starts and passes the self-test everywhere.
 
@@ -53,6 +54,7 @@ them, not to compete with them.
 
 - [ ] One-command install and a ready Claude Code plugin. Target: a new
       developer is talking to Claude within five minutes.
+- [ ] Bring macOS back into CI.
 - [ ] Windows, Linux and macOS for live recording and playback, not just the
       self-test.
 - [ ] Package on PyPI (`pyproject.toml` is in place; publication pending).
